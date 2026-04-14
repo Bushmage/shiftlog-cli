@@ -1,0 +1,49 @@
+{
+  "shiftDate": "2025-04-14",
+  "shiftType": "Day",
+  "lineId": "RP-Line-3",
+  "supervisorName": "Diane Kowalski",
+  "operatorName": "Marcus Hensley",
+  "productionCounts": [
+    {
+      "partNumber": "41212-60060",
+      "targetUnits": 240,
+      "completedUnits": 228,
+      "rejectedUnits": 4
+    },
+    {
+      "partNumber": "41201-60100",
+      "targetUnits": 180,
+      "completedUnits": 175,
+      "rejectedUnits": 2
+    }
+  ],
+  "downtimeEvents": [
+    {
+      "startTime": "09:14",
+      "endTime": "09:47",
+      "durationMinutes": 33,
+      "station": "Hobbing Cell 2",
+      "reasonCode": "DT-04",
+      "description": "Hob arbor runout exceeded tolerance. Arbor pulled and inspected; replaced with spare. Root cause: worn collet.",
+      "correctedBy": "Marcus Hensley"
+    },
+    {
+      "startTime": "13:30",
+      "endTime": "13:45",
+      "durationMinutes": 15,
+      "station": "Lapping Cell 1",
+      "reasonCode": "DT-11",
+      "description": "Lapping compound reservoir ran dry mid-cycle. Reservoir refilled and cycle restarted.",
+      "correctedBy": "Marcus Hensley"
+    }
+  ],
+  "equipmentFlags": [
+    {
+      "equipment": "Hobbing Cell 2 — Collet Assembly",
+      "severity": "WATCH",
+      "note": "Collet showing wear. Recommend inspection before next Day shift. PM may be due."
+    }
+  ],
+  "outgoingNotes": "Part 41212-60060 ran slightly under target due to hobbing downtime. Quality holds on 4 rejected units — flagged for CMM review. Lapping compound stock is low; recommend replenishment before Afternoon shift."
+}

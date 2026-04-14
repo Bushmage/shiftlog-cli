@@ -1,0 +1,14 @@
+{
+  "name": "shiftlog-cli",
+  "version": "1.0.0",
+  "description": "CLI tool for generating shift handoff reports in ring and pinion gear manufacturing",
+  "main": "bin/shiftlog.js",
+  "bin": {
+    "shiftlog": "./bin/shiftlog.js"
+  },
+  "scripts": {
+    "start": "node bin/shiftlog.js"
+  },
+  "type": "commonjs",
+  "license": "MIT"
+}

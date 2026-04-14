@@ -1,0 +1,34 @@
+{
+  "shiftDate": "",
+  "shiftType": "",
+  "lineId": "",
+  "supervisorName": "",
+  "operatorName": "",
+  "productionCounts": [
+    {
+      "partNumber": "",
+      "targetUnits": 0,
+      "completedUnits": 0,
+      "rejectedUnits": 0
+    }
+  ],
+  "downtimeEvents": [
+    {
+      "startTime": "",
+      "endTime": "",
+      "durationMinutes": 0,
+      "station": "",
+      "reasonCode": "",
+      "description": "",
+      "correctedBy": ""
+    }
+  ],
+  "equipmentFlags": [
+    {
+      "equipment": "",
+      "severity": "",
+      "note": ""
+    }
+  ],
+  "outgoingNotes": ""
+}
